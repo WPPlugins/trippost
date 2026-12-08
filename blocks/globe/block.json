@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trippost/globe",
+	"title": "Route globe",
+	"category": "widgets",
+	"icon": "admin-site-alt3",
+	"description": "Your journey drawn on a spinning globe: the route, the countries you reach with their flags, and the distance driven.",
+	"keywords": [ "globe", "world", "route", "trip", "countries", "trippost" ],
+	"textdomain": "trippost",
+	"attributes": {
+		"trip": { "type": "integer", "default": 0 },
+		"from": { "type": "string", "default": "" },
+		"to": { "type": "string", "default": "" },
+		"camera": { "type": "string", "enum": [ "follow", "wide" ], "default": "follow" },
+		"format": { "type": "string", "enum": [ "16:9", "9:16", "4:5" ], "default": "16:9" },
+		"speed": { "type": "string", "enum": [ "0.5", "1", "2" ], "default": "1" },
+		"controls": { "type": "boolean", "default": true },
+		"autoplay": { "type": "boolean", "default": true }
+	},
+	"supports": { "align": [ "wide", "full" ], "html": false },
+	"editorScript": "file:./edit.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,22 @@
+/* Trippost: whole photos in cropped galleries, with a blurred fill around them. */
+.wp-block-gallery.has-nested-images.is-cropped.trippost-fill figure.wp-block-image {
+	position: relative;
+	overflow: hidden;
+}
+.wp-block-gallery.has-nested-images.is-cropped.trippost-fill figure.wp-block-image::before {
+	content: "";
+	position: absolute;
+	inset: -20px;
+	background: var(--trippost-fill) center / cover no-repeat;
+	filter: blur(18px) brightness(0.85);
+	z-index: 0;
+	pointer-events: none;
+}
+.wp-block-gallery.has-nested-images.is-cropped.trippost-fill figure.wp-block-image:not(#individual-image) img {
+	position: relative;
+	z-index: 1;
+	object-fit: contain;
+}
+.wp-block-gallery.has-nested-images.is-cropped.trippost-fill figure.wp-block-image figcaption {
+	z-index: 2;
+}

@@ -1,0 +1,28 @@
+/* Trippost: teaser and forms for followers-only posts. Inherits the theme's fonts and colours. */
+.trippost-teaser {
+	margin: 1.5em 0;
+	padding: 1.25em 1.5em;
+	border: 1px solid rgba(127, 127, 127, .3);
+	border-radius: 8px;
+	background: rgba(127, 127, 127, .06);
+}
+.trippost-teaser.is-short { padding: .6em 1em; margin: .75em 0; }
+.trippost-teaser.is-short p { margin: 0; }
+.trippost-teaser .tp-f-month { margin: 0 0 .25em; font-size: .85em; opacity: .7; text-transform: uppercase; letter-spacing: .05em; }
+.trippost-teaser .tp-f-title { margin: 0 0 .5em; font-size: 1.35em; line-height: 1.3; }
+.tp-f-box { margin: 1em 0 0; border-top: 1px solid rgba(127, 127, 127, .25); padding-top: .75em; }
+.tp-f-box summary { cursor: pointer; font-weight: 600; }
+.tp-f-form { margin-top: .75em; max-width: 30em; }
+.tp-f-form p { margin: 0 0 .75em; }
+.tp-f-form label { display: block; margin-bottom: .25em; font-size: .9em; }
+.tp-f-form input[type="text"],
+.tp-f-form input[type="email"],
+.tp-f-form textarea { box-sizing: border-box; width: 100%; padding: .5em .6em; font: inherit; border: 1px solid rgba(127, 127, 127, .5); border-radius: 4px; background: #fff; color: #222; }
+.tp-f-button { display: inline-block; padding: .6em 1.2em; border: 0; border-radius: 4px; background: #2e86ab; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.tp-f-button:hover, .tp-f-button:focus { background: #246b89; }
+.tp-f-small { font-size: .85em; opacity: .75; }
+.tp-f-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.tp-f-notice { padding: .6em .9em; border-left: 4px solid #29bf12; background: rgba(41, 191, 18, .08); }
+.tp-f-notice.is-error { border-color: #d1495b; background: rgba(209, 73, 91, .08); }
+.trippost-follower-note { font-size: .85em; opacity: .8; }
+.trippost-page { max-width: 40em; margin: 2em auto; padding: 0 16px; }

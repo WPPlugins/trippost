@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trippost/map",
+	"title": "Route map",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Shows your travel route on a map: one trip, the current trip, all trips, or the place of this post.",
+	"keywords": [ "map", "route", "trip", "travel", "trippost" ],
+	"textdomain": "trippost",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"mode": { "type": "string", "enum": [ "current", "trip", "all", "post" ], "default": "current" },
+		"tripId": { "type": "integer", "default": 0 },
+		"height": { "type": "integer", "default": 450 }
+	},
+	"supports": { "align": [ "wide", "full" ], "html": false },
+	"editorScript": "file:./edit.js",
+	"style": "trippost-map",
+	"viewScript": "trippost-map",
+	"render": "file:./render.php"
+}

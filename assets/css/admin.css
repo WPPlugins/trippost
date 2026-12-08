@@ -1,0 +1,45 @@
+/* Settings → Trippost */
+.trippost-admin .card { max-width: 760px; }
+.trippost-admin .tp-how h3 { display: flex; align-items: center; gap: 10px; margin: 1.6em 0 .4em; font-size: 15px; }
+.trippost-admin .tp-how h3:first-of-type { margin-top: 1em; }
+.trippost-admin .tp-n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #127c8a; color: #fff; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+.trippost-admin .tp-how ol { margin-left: 1.6em; }
+.trippost-admin .tp-how details { margin: 12px 0 0; }
+.trippost-admin .tp-how summary { cursor: pointer; color: #2271b1; }
+.trippost-admin .tp-formats { margin: 10px 0 6px; }
+.trippost-admin .tp-formats td:first-child { width: 38%; }
+.trippost-admin .tp-trips { margin-top: 1.4em; padding: 8px 12px; background: #eef6f7; border-left: 4px solid #127c8a; }
+
+/* A drawing of the Custom Fields box in the post editor. */
+.trippost-admin .tp-cf { margin: 14px 0 6px; max-width: 560px; border: 1px solid #dcdcde; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
+.trippost-admin .tp-cf-head { padding: 10px 14px; font-weight: 600; border-bottom: 1px solid #dcdcde; }
+.trippost-admin .tp-cf table { width: 100%; border-collapse: collapse; }
+.trippost-admin .tp-cf th { text-align: left; font-weight: 600; padding: 8px 14px 2px; background: #f6f7f7; }
+.trippost-admin .tp-cf td { padding: 6px 14px; vertical-align: top; }
+.trippost-admin .tp-input { display: block; padding: 4px 8px; border: 1px solid #8c8f94; border-radius: 4px; font-family: Menlo, Consolas, monospace; font-size: 13px; background: #fff; }
+.trippost-admin .tp-cf tr:first-child .tp-input { border-color: #127c8a; box-shadow: 0 0 0 1px #127c8a; }
+.trippost-admin .tp-opt .tp-input { color: #646970; border-style: dashed; }
+.trippost-admin .tp-cf figcaption { padding: 8px 14px 12px; color: #646970; font-size: 13px; }
+
+.trippost-admin .tp-advanced { margin: 4px 0 0; }
+.trippost-admin .tp-advanced summary { cursor: pointer; color: #2271b1; }
+.trippost-admin .tp-foot { color: #646970; margin-top: 24px; }
+.trippost-admin .tp-app-body { padding: 10px 14px 2px; }
+.trippost-admin .tp-app-body p { margin: 0 0 8px; }
+.trippost-admin .tp-app-body .tp-input { display: inline-block; }
+.trippost-admin .tp-app .tp-input { border-color: #127c8a; box-shadow: 0 0 0 1px #127c8a; }
+.trippost-admin .tp-app .tp-opt-line { color: #646970; border-style: dashed; border-color: #8c8f94; box-shadow: none; }
+.trippost-admin .tp-tips { list-style: disc; margin-left: 20px; }
+
+/* Users > Followers */
+.trippost-admin .tp-intro { max-width: 760px; }
+.trippost-admin .tp-inline { display: inline-block; margin: 0 4px 0 0; }
+.trippost-admin .tp-actions { white-space: nowrap; text-align: right; }
+.trippost-admin .tp-follow-settings { margin: 16px 0; }
+.trippost-admin .nav-tab-wrapper { margin-bottom: 16px; }
+#tp-owner-qr .tp-owner-done { color: #00a32a; font-weight: 600; }
+#tp-owner-qr .tp-owner-done::before { content: "\2713\00a0"; }
+.trippost-admin .tp-lookup { margin: 12px 0; padding: 10px 14px; border-left: 4px solid #72aee6; background: #f0f6fc; }
+.trippost-admin .tp-lookup.is-on { border-left-color: #00a32a; background: #edfaef; }
+.trippost-admin .tp-lookup p { margin: .4em 0; }
+.trippost-admin tr#place-lookup:target th, .trippost-admin tr#place-lookup:target td { background: #fff8e5; }

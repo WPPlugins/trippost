@@ -1,0 +1,1 @@
+<?php return array( 'dependencies' => array( 'trippost-map', 'wp-blocks', 'wp-block-editor', 'wp-components', 'wp-element', 'wp-i18n', 'wp-api-fetch', 'wp-data', 'wp-editor' ), 'version' => '0.1.0' );
